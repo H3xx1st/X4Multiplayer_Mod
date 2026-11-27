@@ -52,8 +52,14 @@ player-ID shortcut was used to turn the failure into a pass.
 
 ## Before release
 
-Package and supervise the coordinator behind the in-game UI; deliver/replay real
-second-pass readiness across rebuild; implement secure admission/identity/admin
+On 28 November the source gained MD-owned readiness replay with current UI/load
+tokens, early listener registration, ordered first-pass/ready delivery and strict
+native gating in the companion. Real-source fixtures cover all three packaged
+loaders and stale/lost/duplicate replies. This repairs the demonstrated delivery
+sequence in fixtures; proprietary MD execution and live join acceptance remain open.
+
+Package and supervise the coordinator behind the in-game UI; qualify the new
+second-pass replay in the real engine across rebuild/save loads; implement secure admission/identity/admin
 queues and owner recovery; qualify cancel/disconnect, sector mappings and reconnect;
 test interactive Linux behavior and host-owned gameplay/persistence outcomes.
 Headless admin notifications/approvals belong in designated X4 clients while the

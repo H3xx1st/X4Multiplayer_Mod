@@ -14,3 +14,16 @@ Runtime acceptance still requires opening the picker and resizing/reopening
 menus inside X4, then observing an authorized host snapshot sync and native
 universe readiness. The UI requires the optional `x4mp_join` native bridge and
 a compatible background coordinator; it does not implement admin authorization.
+
+Readiness delivery has separate real-source fixtures:
+
+```sh
+luajit tests/lifecycle_replay.lua release
+python3 tests/test_readiness_contract.py
+```
+
+They cover each packaged platform loader/helper, generation before registration,
+extension rediscovery, lost replies/retries, load invalidation, stale/malformed/
+duplicate replies and the ordered strict ready gate. Python checks the MD producer
+and root load invalidators plus UI ordering/copy parity. Game/MD/native boundaries
+are stubbed; these tests do not execute X4 or prove a live networked universe.

@@ -29,6 +29,14 @@ Cancellation covers waiting/sync/validation; loading and full disconnect/reconne
 still depend on the native lifecycle. Readiness must come from the definitive
 universe-generated event, including after UI reload, rather than a player-ID poll.
 
+The matching source now includes a shared lifecycle helper loaded before native
+discovery and a separate root MD readiness script. It queries/replays confirmed
+generation state, clears saved proof on load and rejects replies from another
+UI/load. Rebuild the companion native client as well: the inherited timeout bypass
+has been removed there. Install helper, platform loader, ui.xml and MD file together.
+See the [readiness design and checks](https://github.com/H3xx1st/X4Native_Linux/blob/codex/headless-host-and-join/docs/READINESS_REPLAY.md).
+Real engine ordering/save-restore and connected gameplay still need acceptance.
+
 Run `tests/join_menu.lua` with LuaJIT for menu/state regressions. Native builds,
 visual UI acceptance and a live connected world are separate checks. The source
 is a draft until the coordinator is packaged and Windows/Linux runtime acceptance
